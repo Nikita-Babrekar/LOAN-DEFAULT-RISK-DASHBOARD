@@ -1,4 +1,4 @@
-# LOAN-DEFAULT-RISK-DASHBOARD# Loan Default Risk Dashboard
+# LOAN-DEFAULT-RISK-DASHBOARD
 
 An end-to-end credit risk analytics project built with **Python**, **MySQL**, and **Power BI** to identify high-risk customer segments and flag loan applications that require manual review.
 
